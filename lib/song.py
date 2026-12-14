@@ -1,5 +1,6 @@
 
 class Song:
+        """Represent a song and track music library statistics."""
     # Class attributes
     count = 0
     genres = []
